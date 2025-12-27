@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internships | VaultofCodes</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9fb;
+    margin: 0;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+/* ===== GRID ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.card p {
+    margin: 6px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+/* ===== BUTTON ===== */
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 16px;
+    background: #0d6efd;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.card a:hover {
+    background: #084298;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1000px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Internships</h1>
+
+<div class="grid">
+
+    <div class="card">
+        <h3>Web Development Internship Program</h3>
+        <p>Duration: 1 month / 2 months</p>
+        <p>Location: Virtual</p>
+        <p>Stipend: -</p>
+        <p>Start date: 05/11/2023</p>
+        <a href="https://example.com" target="_blank">View Details</a>
+    </div>
+
+    <div class="card">
+        <h3>App Development Internship Program</h3>
+        <p>Duration: 1 month / 2 months</p>
+        <p>Location: Virtual</p>
+        <p>Stipend: -</p>
+        <p>Start date: 05/11/2023</p>
+        <a href="https://example.com" target="_blank">View Details</a>
+    </div>
+
+    <div class="card">
+        <h3>Python Programming Internship Program</h3>
+        <p>Duration: 1 month / 2 months</p>
+        <p>Location: Virtual</p>
+        <p>Stipend: -</p>
+        <p>Start date: 05/11/2023</p>
+        <a href="https://example.com" target="_blank">View Details</a>
+    </div>
+
+    <div class="card">
+        <h3>Java Programming Internship Program</h3>
+        <p>Duration: 1 month / 2 months</p>
+        <p>Location: Virtual</p>
+        <p>Stipend: -</p>
+        <p>Start date: 05/11/2023</p>
+        <a href="https://example.com" target="_blank">View Details</a>
+    </div>
+
+</div>
+
+</body>
+</html>
